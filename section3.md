@@ -6,5 +6,5 @@ pagetitle: CV
 [Home](index.html) / CV
 </div>
 
-CV coming soon.
+CV coming soon...
 
